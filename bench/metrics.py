@@ -1,0 +1,1 @@
+"""Metrics collection for topology benchmarks."""\n# TODO: Implement coordination tax and latency metrics

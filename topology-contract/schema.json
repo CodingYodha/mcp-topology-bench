@@ -1,0 +1,1 @@
+{\n  "routing_conditions": ["system.load > 80", "has_permission('admin')"],\n  "fallback_policy": "fail-open",\n  "authority_level": "initiator",\n  "conflict_priority": 10\n}

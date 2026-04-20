@@ -1,0 +1,1 @@
+{\n  "routing_conditions": ["requires_auth", "critical_operation"],\n  "fallback_policy": "fail-closed",\n  "authority_level": "responder",\n  "conflict_priority": 0\n}

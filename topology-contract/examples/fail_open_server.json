@@ -1,0 +1,1 @@
+{\n  "routing_conditions": ["public_data_access", "general_query"],\n  "fallback_policy": "fail-open",\n  "authority_level": "initiator",\n  "conflict_priority": 5\n}

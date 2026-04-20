@@ -1,0 +1,1 @@
+# Coordination Tax\n\nThe coordination tax refers to the overhead introduced when multiple agents communicate, delegate tasks, and synchronize state. This includes latency from message passing, token usage for context sharing, and potential conflicts during resolution of overlapping agent actions.\n

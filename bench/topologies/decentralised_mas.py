@@ -1,0 +1,1 @@
+"""Decentralised Multi-Agent System topology (peer-to-peer)."""\n# TODO: Implement decentralised P2P topology
